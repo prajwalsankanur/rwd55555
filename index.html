@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Myntra 2.0</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="promo">FLAT 10% OFF · SAVE10</div>
+<header>
+  <b class="logo">Myntra<span>2.0</span></b>
+  <input id="q" type="search" list="hist"><datalist id="hist"></datalist>
+  <select id="lang"></select>
+  <button id="voice">🎤</button><label class="up">📷<input id="photo" type="file" accept="image/*" hidden></label>
+  <button id="text">A+</button><button id="profileBtn"></button><button id="aiBtn"></button>
+  <button id="recentBtn"></button><button id="compareBtn"></button>
+  <button id="theme"></button>
+  <button id="ordersBtn"></button>
+  <button id="wishBtn"></button>
+  <button id="bagBtn"></button>
+</header>
+<nav id="cats"></nav>
+<section id="banner"></section>
+<div id="home"></div>
+<div class="filters">
+  <select id="rate"></select>
+  <select id="price"></select><select id="disc"></select><select id="size"></select>
+  <select id="brand"></select>
+  <select id="sort"></select>
+  <label><input type="checkbox" id="top"> 4★+</label>
+</div>
+<main id="grid"></main>
+<footer id="foot"></footer>
+<div id="bottom"></div>
+<dialog id="box"><button class="x">✕</button><div id="body"></div></dialog>
+<div id="toast"></div>
+<script src="script.js"></script>
+<script src="home.js"></script>
+<script src="order.js"></script>
+<script src="pay.js"></script>
+<script src="assistant.js"></script>
+<script src="theme.js"></script>
+<script src="stylist.js"></script>
+<script src="translate.js"></script>
+</body>
+</html>
